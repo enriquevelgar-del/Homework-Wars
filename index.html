@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Enhanced Website</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background: #333; color: #fff; padding: 10px 0; text-align: center; }
+        header h1 { margin: 0; }
+        main { padding: 20px; }
+        .hover-box {
+            width: 200px;
+            height: 200px;
+            background: #007bff;
+            margin: 10px auto;
+            transition: background 0.3s;
+        }
+        .hover-box:hover { background: #0056b3; }
+        footer { text-align: center; padding: 10px 0; background: #333; color: #fff; position: relative; bottom: 0; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Enhanced Website</h1>
+    </header>
+    <main>
+        <p>This is an example of a self-contained website created by combining HTML, CSS, and JavaScript. Click the box below to see an alert!</p>
+        <div class="hover-box" onclick="showAlert()"></div>
+    </main>
+    <footer>
+        <p>&copy; 2026 My Enhanced Website. All Rights Reserved.</p>
+    </footer>
+    <script>
+        function showAlert() {
+            alert('Hello! This is an alert from your enhanced website!');
+        }
+    </script>
+</body>
+</html>
